@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DURING | 보건 온보딩 가이드</title>
+
+<!-- OG 태그 (플로우·카카오톡·슬랙 등 링크 미리보기용) -->
+<meta property="og:type"        content="website">
+<meta property="og:title"       content="DURING | 보건 온보딩 가이드">
+<meta property="og:description" content="DURING 신규 입사자를 위한 보건 안내서 🌿 건강검진 · 안전보건교육 · MSDS · 응급처치 영상까지 한 번에 확인하세요!">
+<meta property="og:image"       content="images/og-thumbnail.png">
+<meta property="og:locale"      content="ko_KR">
+
+<!-- Twitter Card (선택) -->
+<meta name="twitter:card"        content="summary_large_image">
+<meta name="twitter:title"       content="DURING | 보건 온보딩 가이드">
+<meta name="twitter:description" content="DURING 신규 입사자를 위한 보건 안내서 🌿 건강검진 · 안전보건교육 · MSDS · 응급처치 영상까지 한 번에 확인하세요!">
+
+<!-- 검색엔진·공유용 기본 메타 -->
+<meta name="description" content="DURING 신규 입사자를 위한 보건 온보딩 가이드. 건강검진 기준, 산업안전보건교육, MSDS, 응급처치 절차를 확인하세요.">
+<meta name="author"      content="DURING 보건관리자">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green: #2dbe7a;
+    --green-light: #e6f9f0;
+    --green-mid: #a8eecb;
+    --teal: #1aacaa;
+    --teal-light: #e2f6f6;
+    --yellow: #ffe066;
+    --orange: #ff8c42;
+    --bg: #f4faf7;
+    --text: #1e3a2f;
+    --muted: #7aab92;
+    --card-border: #d0edd9;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:var(--bg); color:var(--text); font-family:'Noto Sans KR',sans-serif; font-size:15px; line-height:1.7; }
+
+  /* HEADER */
+  header { background:linear-gradient(135deg,#2dbe7a 0%,#1aacaa 60%,#0f8f8d 100%); color:white; padding:56px 60px 80px; position:relative; overflow:hidden; }
+  header::before { content:'🌿'; font-size:220px; position:absolute; right:60px; top:-20px; opacity:.18; line-height:1; pointer-events:none; }
+  header::after { content:''; position:absolute; bottom:-40px; left:0; right:0; height:80px; background:var(--bg); border-radius:50% 50% 0 0/100% 100% 0 0; }
+  .header-eyebrow { font-size:11px; letter-spacing:4px; text-transform:uppercase; color:rgba(255,255,255,.75); font-weight:700; margin-bottom:14px; display:flex; align-items:center; gap:8px; }
+  .header-eyebrow::before { content:''; width:24px; height:2px; background:rgba(255,255,255,.5); display:inline-block; }
+  .header-title { font-family:'Nunito','Noto Sans KR',sans-serif; font-size:58px; font-weight:900; line-height:1.1; margin-bottom:12px; letter-spacing:-1px; }
+  .header-title .highlight { background:var(--yellow); color:var(--text); padding:0 10px; border-radius:8px; display:inline-block; }
+  .header-sub { font-size:15px; color:rgba(255,255,255,.85); font-weight:300; max-width:520px; margin-top:10px; }
+  .slogan-pill { display:inline-flex; align-items:center; gap:10px; background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:50px; padding:8px 20px; margin-top:20px; font-size:13px; color:white; font-weight:600; }
+  .slogan-pill .dot { width:8px; height:8px; background:var(--yellow); border-radius:50%; animation:pulse 2s infinite; flex-shrink:0; }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.6;transform:scale(1.3)} }
+
+  /* PROGRESS */
+  .progress-wrap { background:white; padding:16px 60px; display:flex; align-items:center; gap:20px; box-shadow:0 2px 12px rgba(45,190,122,.1); position:sticky; top:0; z-index:100; border-bottom:2px solid var(--card-border); }
+  .progress-icon { font-size:20px; }
+  .progress-label { font-size:12px; font-weight:700; color:var(--muted); letter-spacing:1px; text-transform:uppercase; white-space:nowrap; }
+  .progress-bar-bg { flex:1; height:8px; background:var(--green-light); border-radius:10px; overflow:hidden; }
+  .progress-bar-fill { height:100%; background:linear-gradient(90deg,var(--green),var(--teal)); border-radius:10px; transition:width .5s cubic-bezier(.4,0,.2,1); width:0%; }
+  .progress-pct { font-family:'Nunito',sans-serif; font-size:20px; font-weight:900; color:var(--green); min-width:48px; text-align:right; }
+
+  /* MAIN */
+  main { max-width:860px; margin:0 auto; padding:56px 40px; }
+  .section { margin-bottom:60px; opacity:0; transform:translateY(20px); animation:fadeUp .5s ease forwards; }
+  .section:nth-child(1){animation-delay:.1s} .section:nth-child(2){animation-delay:.2s} .section:nth-child(3){animation-delay:.3s}
+  .section:nth-child(4){animation-delay:.4s} .section:nth-child(5){animation-delay:.5s} .section:nth-child(6){animation-delay:.6s}
+  .section:nth-child(7){animation-delay:.7s} .section:nth-child(8){animation-delay:.8s} .section:nth-child(9){animation-delay:.9s}
+  @keyframes fadeUp { to{opacity:1;transform:translateY(0)} }
+  .section-header { display:flex; align-items:center; gap:14px; margin-bottom:24px; }
+  .section-icon { width:44px; height:44px; background:var(--green-light); border-radius:12px; display:flex; align-items:center; justify-content:center; font-size:22px; flex-shrink:0; }
+  .section-title { font-size:19px; font-weight:700; color:var(--text); }
+  .section-title span { font-size:12px; font-weight:500; color:var(--muted); margin-left:8px; }
+
+  /* CHECKLIST */
+  .checklist { list-style:none; display:flex; flex-direction:column; gap:10px; }
+  .checklist li { display:flex; align-items:flex-start; gap:14px; background:white; border:1.5px solid var(--card-border); border-radius:14px; padding:16px 20px; cursor:pointer; transition:all .2s; font-size:14px; font-weight:500; color:var(--text); box-shadow:0 2px 8px rgba(45,190,122,.05); position:relative; overflow:hidden; }
+  .checklist li:hover { border-color:var(--green); box-shadow:0 4px 16px rgba(45,190,122,.15); transform:translateY(-1px); }
+  .checklist li.done { background:var(--green-light); border-color:var(--green-mid); color:var(--muted); text-decoration:line-through; }
+  .checklist li::after { content:''; position:absolute; top:0; left:-100%; width:60%; height:100%; background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent); transform:skewX(-20deg); pointer-events:none; }
+  .checklist li.flash::after { animation:sweep .5s ease forwards; }
+  @keyframes sweep { to{left:160%} }
+  .checkbox { width:22px; height:22px; border:2px solid var(--card-border); border-radius:6px; flex-shrink:0; margin-top:1px; display:flex; align-items:center; justify-content:center; font-size:13px; transition:all .25s; background:white; color:transparent; }
+  .checklist li.done .checkbox { background:var(--green); border-color:var(--green); color:white; transform:scale(1.15); }
+  .done-badge { margin-left:auto; flex-shrink:0; font-size:11px; font-weight:700; color:var(--green); opacity:0; transform:scale(.7); transition:all .3s; white-space:nowrap; }
+  .checklist li.done .done-badge { opacity:1; transform:scale(1); }
+
+  /* 건강검진 기준 박스 */
+  .checkup-box { background:white; border:1.5px solid var(--card-border); border-radius:16px; overflow:hidden; margin-top:12px; box-shadow:0 2px 12px rgba(45,190,122,.06); }
+  .checkup-header { display:flex; align-items:center; gap:12px; padding:16px 20px; cursor:pointer; background:var(--green-light); transition:background .15s; user-select:none; }
+  .checkup-header:hover { background:#d5f5e7; }
+  .checkup-toggle-icon { font-size:18px; }
+  .checkup-title { font-size:14px; font-weight:700; color:var(--text); flex:1; }
+  .checkup-arrow { font-size:12px; color:var(--muted); transition:transform .25s; }
+  .checkup-header.open .checkup-arrow { transform:rotate(180deg); }
+  .checkup-body { max-height:0; overflow:hidden; transition:max-height .35s ease; }
+  .checkup-body.open { max-height:600px; }
+  .checkup-inner { padding:20px; display:flex; flex-direction:column; gap:12px; }
+  .checkup-row { display:flex; gap:12px; align-items:flex-start; padding:14px 16px; border-radius:12px; background:var(--bg); border:1px solid var(--card-border); }
+  .checkup-row-icon { font-size:22px; flex-shrink:0; margin-top:2px; }
+  .checkup-row-content {}
+  .checkup-row-title { font-size:13px; font-weight:800; color:var(--text); margin-bottom:4px; }
+  .checkup-row-desc { font-size:13px; color:#4a7a60; line-height:1.6; }
+  .checkup-row-law { display:inline-block; margin-top:5px; font-size:10px; font-weight:700; background:var(--green-light); color:var(--green); padding:2px 8px; border-radius:20px; }
+  .checkup-cta { display:flex; gap:10px; margin-top:4px; flex-wrap:wrap; }
+  .checkup-btn { display:inline-flex; align-items:center; gap:6px; font-size:13px; font-weight:700; padding:9px 16px; border-radius:10px; border:none; cursor:pointer; transition:all .2s; text-decoration:none; }
+  .checkup-btn.primary { background:linear-gradient(135deg,var(--green),var(--teal)); color:white; box-shadow:0 4px 12px rgba(45,190,122,.25); }
+  .checkup-btn.primary:hover { transform:translateY(-1px); box-shadow:0 6px 16px rgba(45,190,122,.35); }
+  .checkup-btn.ghost { background:white; color:var(--text); border:1.5px solid var(--card-border); }
+  .checkup-btn.ghost:hover { border-color:var(--green); box-shadow:0 4px 12px rgba(45,190,122,.1); }
+
+  /* TABLE */
+  .info-table { width:100%; border-collapse:separate; border-spacing:0; border-radius:14px; overflow:hidden; box-shadow:0 2px 12px rgba(45,190,122,.08); font-size:14px; }
+  .info-table th { background:var(--green); color:white; padding:14px 20px; text-align:left; font-weight:600; font-size:12px; letter-spacing:.5px; }
+  .info-table td { padding:14px 20px; background:white; border-bottom:1px solid var(--green-light); vertical-align:top; }
+  .info-table tr:last-child td { border-bottom:none; }
+  .info-table tr:nth-child(even) td { background:#f9fefb; }
+  .badge { display:inline-block; background:var(--orange); color:white; font-size:10px; font-weight:700; padding:2px 8px; border-radius:20px; margin-right:6px; vertical-align:middle; }
+
+  /* BUTTONS */
+  .link-buttons { display:flex; flex-wrap:wrap; gap:12px; }
+  .action-btn { display:inline-flex; align-items:center; gap:10px; text-decoration:none; color:white; font-weight:700; font-size:14px; background:linear-gradient(135deg,var(--green),var(--teal)); padding:13px 18px; border-radius:14px; box-shadow:0 8px 20px rgba(26,172,170,.18); transition:transform .2s,box-shadow .2s; cursor:pointer; border:none; }
+  .action-btn.secondary { background:white; color:var(--text); border:1.5px solid var(--card-border); box-shadow:none; }
+  .action-btn:hover { transform:translateY(-2px); box-shadow:0 10px 24px rgba(26,172,170,.22); }
+  .action-btn.secondary:hover { box-shadow:0 8px 18px rgba(45,190,122,.12); }
+
+  /* VIDEO SECTION */
+  .video-section { display:flex; flex-direction:column; gap:16px; }
+  .video-card { background:white; border:1.5px solid var(--card-border); border-radius:18px; overflow:hidden; box-shadow:0 3px 12px rgba(45,190,122,.07); transition:border-color .2s; }
+  .video-card.active { border-color:var(--teal); box-shadow:0 6px 24px rgba(26,172,170,.15); }
+  .video-header { display:flex; align-items:center; gap:14px; padding:18px 22px; cursor:pointer; transition:background .15s; }
+  .video-card.active .video-header { background:var(--teal-light); }
+  .play-btn { width:44px; height:44px; border-radius:50%; flex-shrink:0; background:linear-gradient(135deg,var(--green),var(--teal)); display:flex; align-items:center; justify-content:center; color:white; font-size:16px; box-shadow:0 4px 12px rgba(45,190,122,.3); transition:transform .2s; }
+  .video-header:hover .play-btn { transform:scale(1.1); }
+  .video-info { flex:1; }
+  .video-title { font-size:15px; font-weight:700; color:var(--text); }
+  .video-meta { font-size:12px; color:var(--muted); margin-top:3px; display:flex; align-items:center; gap:6px; }
+  .video-tag { display:inline-flex; align-items:center; background:var(--green-light); color:var(--green); border-radius:20px; padding:2px 10px; font-size:11px; font-weight:700; }
+  .video-arrow { font-size:12px; color:var(--muted); transition:transform .25s; margin-left:8px; }
+  .video-card.active .video-arrow { transform:rotate(180deg); }
+
+  /* 실제 영상 임베드 영역 */
+  .video-body { max-height:0; overflow:hidden; transition:max-height .5s ease; }
+  .video-card.active .video-body { max-height:640px; }
+  .video-player-wrap { margin:0 20px 20px; border-radius:14px; overflow:hidden; background:#0a1a0f; border:2px solid var(--green-mid); position:relative; }
+  .video-player-wrap video { width:100%; display:block; border-radius:12px; max-height:440px; background:#000; }
+
+  /* STEP CARDS */
+  .card-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+  .step-card { background:white; border:1.5px solid var(--card-border); border-radius:18px; padding:22px 18px; box-shadow:0 4px 14px rgba(45,190,122,.07); transition:transform .2s,box-shadow .2s,border-color .2s; }
+  .step-card:hover { transform:translateY(-4px); box-shadow:0 10px 24px rgba(45,190,122,.14); border-color:var(--green); }
+  .step-no { width:34px; height:34px; border-radius:50%; background:linear-gradient(135deg,var(--green),var(--teal)); color:white; font-family:'Nunito',sans-serif; font-weight:900; display:flex; align-items:center; justify-content:center; margin-bottom:12px; }
+  .step-title { font-size:15px; font-weight:800; margin-bottom:8px; color:var(--text); }
+  .step-desc { font-size:13px; color:#4a7a60; line-height:1.7; }
+
+  /* FAQ */
+  .faq-list { display:flex; flex-direction:column; gap:10px; }
+  .faq-item { background:white; border:1.5px solid var(--card-border); border-radius:14px; overflow:hidden; transition:border-color .2s; }
+  .faq-item.active { border-color:var(--teal); }
+  .faq-q { padding:17px 22px; font-weight:700; font-size:14px; cursor:pointer; display:flex; align-items:center; gap:12px; transition:background .15s; user-select:none; }
+  .faq-item.active .faq-q { background:var(--teal-light); }
+  .q-mark { width:28px; height:28px; background:var(--teal-light); color:var(--teal); border-radius:8px; display:flex; align-items:center; justify-content:center; font-family:'Nunito',sans-serif; font-weight:900; font-size:14px; flex-shrink:0; }
+  .faq-item.active .q-mark { background:var(--teal); color:white; }
+  .faq-arrow { margin-left:auto; font-size:12px; color:var(--muted); transition:transform .25s; }
+  .faq-item.active .faq-arrow { transform:rotate(180deg); }
+  .faq-a { max-height:0; overflow:hidden; transition:max-height .3s ease,padding .3s; font-size:14px; color:#4a7a60; padding:0 22px 0 62px; background:var(--teal-light); }
+  .faq-a.open { max-height:300px; padding:0 22px 16px 62px; }
+
+  /* CONTACT */
+  .contact-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+  .contact-card { background:white; border:1.5px solid var(--card-border); border-radius:16px; padding:24px 20px; transition:all .2s; box-shadow:0 2px 8px rgba(45,190,122,.05); text-align:center; }
+  .contact-card:hover { border-color:var(--green); transform:translateY(-3px); box-shadow:0 8px 24px rgba(45,190,122,.15); }
+  .contact-emoji { font-size:32px; margin-bottom:10px; }
+  .contact-role { font-size:11px; font-weight:700; letter-spacing:2px; text-transform:uppercase; color:var(--muted); margin-bottom:6px; }
+  .contact-name { font-size:17px; font-weight:700; color:var(--text); margin-bottom:8px; }
+  .contact-info { font-size:13px; color:var(--muted); line-height:1.8; }
+  .contact-info a { color:var(--teal); text-decoration:none; font-weight:500; }
+  .contact-info a:hover { text-decoration:underline; }
+
+  /* NOTICE BANNER */
+  .notice-banner { background:linear-gradient(135deg,#fff8e1,#fff3cd); border:1.5px solid #ffe082; border-radius:14px; padding:16px 20px; display:flex; align-items:flex-start; gap:12px; margin-bottom:20px; }
+  .notice-banner .notice-icon { font-size:22px; flex-shrink:0; margin-top:1px; }
+  .notice-banner .notice-text { font-size:13px; color:#6b5a00; line-height:1.7; }
+  .notice-banner .notice-text strong { color:#4a3a00; }
+
+  /* MSDS 섹션 */
+  /* MSDS 접힘 패널 */
+  .msds-panel { max-height:0; overflow:hidden; transition:max-height .4s ease, margin .4s ease; margin-top:0; }
+  .msds-panel.open { max-height:2000px; margin-top:20px; }
+
+  .msds-search-wrap { position:relative; margin-bottom:20px; }
+  .msds-search-icon { position:absolute; left:18px; top:50%; transform:translateY(-50%); font-size:18px; pointer-events:none; }
+  .msds-search-input { width:100%; padding:14px 20px 14px 50px; font-size:14px; font-family:'Noto Sans KR',sans-serif; border:2px solid var(--card-border); border-radius:14px; background:white; color:var(--text); outline:none; box-shadow:0 2px 10px rgba(45,190,122,.06); transition:border-color .2s,box-shadow .2s; }
+  .msds-search-input:focus { border-color:var(--green); box-shadow:0 4px 16px rgba(45,190,122,.15); }
+  .msds-search-input::placeholder { color:var(--muted); }
+  .msds-search-clear { position:absolute; right:14px; top:50%; transform:translateY(-50%); background:var(--green-light); border:none; border-radius:50%; width:26px; height:26px; font-size:12px; cursor:pointer; color:var(--muted); display:none; align-items:center; justify-content:center; transition:all .2s; }
+  .msds-search-clear:hover { background:var(--green-mid); color:var(--text); }
+  .msds-search-clear.visible { display:flex; }
+
+  .msds-team-filters { display:flex; flex-wrap:wrap; gap:7px; margin-bottom:20px; }
+  .msds-chip { display:inline-flex; align-items:center; gap:6px; padding:7px 14px; border-radius:50px; border:1.5px solid var(--card-border); background:white; color:var(--text); font-size:12px; font-weight:600; cursor:pointer; transition:all .2s; user-select:none; box-shadow:0 2px 6px rgba(45,190,122,.04); }
+  .msds-chip:hover { border-color:var(--green); background:var(--green-light); }
+  .msds-chip.active { background:linear-gradient(135deg,var(--green),var(--teal)); color:white; border-color:transparent; box-shadow:0 4px 12px rgba(45,190,122,.25); }
+  .msds-chip.all-chip { border-color:var(--teal); color:var(--teal); font-weight:700; }
+  .msds-chip.all-chip.active { background:linear-gradient(135deg,var(--teal),#0f8f8d); }
+
+  .msds-result-header { display:flex; align-items:center; justify-content:space-between; margin-bottom:14px; }
+  .msds-result-count { font-size:13px; color:var(--muted); font-weight:600; }
+  .msds-result-count em { color:var(--green); font-family:'Nunito',sans-serif; font-size:18px; font-weight:900; font-style:normal; }
+
+  .msds-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); gap:12px; }
+  .msds-card { background:white; border:1.5px solid var(--card-border); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:10px; box-shadow:0 2px 8px rgba(45,190,122,.05); transition:all .2s; cursor:pointer; text-decoration:none; color:inherit; }
+  .msds-card:hover { border-color:var(--green); transform:translateY(-3px); box-shadow:0 8px 20px rgba(45,190,122,.14); }
+  .msds-card-top { display:flex; align-items:flex-start; gap:12px; }
+  .msds-pdf-icon { width:40px; height:40px; border-radius:10px; background:linear-gradient(135deg,#ff6b6b,#ee5a24); display:flex; align-items:center; justify-content:center; color:white; font-size:16px; flex-shrink:0; box-shadow:0 3px 8px rgba(238,90,36,.2); }
+  .msds-info { flex:1; min-width:0; }
+  .msds-substance { font-size:14px; font-weight:800; color:var(--text); line-height:1.4; word-break:keep-all; margin-bottom:4px; }
+  .msds-substance mark { background:var(--yellow); color:var(--text); border-radius:3px; padding:0 2px; }
+  .msds-team-badge { display:inline-flex; align-items:center; gap:4px; background:var(--green-light); color:var(--green); border-radius:20px; padding:3px 10px; font-size:11px; font-weight:700; }
+  .msds-card-bottom { display:flex; align-items:center; justify-content:space-between; padding-top:8px; border-top:1px solid var(--green-light); }
+  .msds-open-btn { display:inline-flex; align-items:center; gap:5px; font-size:12px; font-weight:700; color:var(--teal); }
+  .msds-filename { font-size:11px; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; max-width:140px; }
+
+  .msds-empty { text-align:center; padding:48px 20px; }
+  .msds-empty-icon { font-size:48px; margin-bottom:12px; }
+  .msds-empty-title { font-size:16px; font-weight:700; color:var(--text); margin-bottom:6px; }
+  .msds-empty-desc { font-size:13px; color:var(--muted); line-height:1.7; }
+
+  /* FOOTER */
+  footer { background:linear-gradient(135deg,#2dbe7a,#1aacaa); color:white; text-align:center; padding:40px 36px; font-size:13px; }
+  .footer-logo { font-family:'Nunito',sans-serif; font-size:26px; font-weight:900; letter-spacing:4px; margin-bottom:10px; }
+  .footer-divider { width:40px; height:2px; background:rgba(255,255,255,.4); margin:14px auto; border-radius:2px; }
+  footer p { opacity:.8; margin-bottom:4px; }
+
+  /* TOAST */
+  .toast { position:fixed; bottom:32px; left:50%; transform:translateX(-50%) translateY(20px); background:var(--text); color:white; padding:12px 22px; border-radius:50px; font-size:13px; font-weight:600; box-shadow:0 8px 24px rgba(0,0,0,.18); z-index:9999; opacity:0; transition:all .3s; pointer-events:none; white-space:nowrap; }
+  .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
+
+  /* VIDEO LOADING */
+  .video-loading { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,.5); border-radius:12px; color:white; font-size:13px; gap:10px; }
+  .spinner { width:20px; height:20px; border:2px solid rgba(255,255,255,.3); border-top-color:white; border-radius:50%; animation:spin .8s linear infinite; }
+  @keyframes spin { to{transform:rotate(360deg)} }
+
+  @media(max-width:768px) {
+    header { padding:42px 24px 70px; }
+    header::before { font-size:140px; right:20px; top:0; }
+    .header-title { font-size:38px; }
+    .progress-wrap { padding:14px 18px; gap:12px; }
+    main { padding:32px 18px; }
+    .info-table th,.info-table td { padding:12px; font-size:13px; }
+    .faq-a { padding:0 16px 0 52px; }
+    .faq-a.open { padding:0 16px 14px 52px; }
+    .video-player-wrap video { max-height:240px; }
+    .msds-grid { grid-template-columns:1fr; }
+    .msds-team-filters { gap:5px; }
+    .msds-chip { font-size:11px; padding:6px 11px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-eyebrow">ONBOARDING GUIDE · HEALTH &amp; SAFETY</div>
+  <div class="header-title"><span class="highlight">보건</span> 온보딩</div>
+  <p class="header-sub">DURING 신규 입사자를 위한 보건 안내서입니다.<br>아래 항목을 차근차근 확인하고 체크해 주세요 😊</p>
+  <div class="slogan-pill">
+    <span class="dot"></span>
+    Safe Working, During Working — 일하는 모든 순간, 건강이 먼저입니다
+  </div>
+</header>
+
+<!-- PROGRESS -->
+<div class="progress-wrap">
+  <span class="progress-icon">🌱</span>
+  <span class="progress-label">온보딩 진행률</span>
+  <div class="progress-bar-bg"><div class="progress-bar-fill" id="progressFill"></div></div>
+  <span class="progress-pct" id="progressPct">0%</span>
+</div>
+
+<main>
+
+  <!-- ① 온보딩 체크리스트 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">✅</div>
+      <div class="section-title">입사 후 보건 체크리스트 <span>하나씩 클릭해서 완료해 보세요!</span></div>
+    </div>
+    <ul class="checklist" id="checklist">
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>보건관리자 및 비상연락망 확인하기</span><span class="done-badge">✔ 완료!</span></li>
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>건강검진 기준 및 대상 여부 확인하기</span><span class="done-badge">✔ 완료!</span></li>
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>산업안전보건교육 기준 확인 및 이수하기</span><span class="done-badge">✔ 완료!</span></li>
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>작업환경 유해인자 안내 및 MSDS 확인하기</span><span class="done-badge">✔ 완료!</span></li>
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>🐰 2026 건강증진 프로그램 소개 영상 시청하기</span><span class="done-badge">✔ 완료!</span></li>
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>🚑 재해 형태별 응급처치 및 사고 대응절차 영상 시청하기</span><span class="done-badge">✔ 완료!</span></li>
+      <li onclick="toggleCheck(this)"><div class="checkbox">✓</div><span>사내 응급처치 절차 및 대피 경로 숙지하기</span><span class="done-badge">✔ 완료!</span></li>
+    </ul>
+  </div>
+
+  <!-- ② 건강검진 기준 및 대상 여부 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🩺</div>
+      <div class="section-title">건강검진 기준 및 대상 여부</div>
+    </div>
+
+    <div class="checkup-box">
+      <div class="checkup-header" id="checkupHeader" onclick="toggleCheckup()">
+        <span class="checkup-toggle-icon">📋</span>
+        <span class="checkup-title">건강검진 종류별 기준 확인하기</span>
+        <span class="checkup-arrow" id="checkupArrow">▼</span>
+      </div>
+      <div class="checkup-body" id="checkupBody">
+        <div class="checkup-inner">
+
+          <div class="checkup-row">
+            <div class="checkup-row-icon">🏢</div>
+            <div class="checkup-row-content">
+              <div class="checkup-row-title">일반건강검진</div>
+              <div class="checkup-row-desc">
+                사무직 근로자 : 2년마다 1회 실시<br>
+                비사무직 근로자 : 1년마다 1회 실시<br>
+                국민건강보험 가입자는 건강보험공단에서 별도 안내 발송
+              </div>
+              <span class="checkup-row-law">국민건강보험법 · 산업안전보건법 제129조</span>
+            </div>
+          </div>
+
+          <div class="checkup-row">
+            <div class="checkup-row-icon">⚗️</div>
+            <div class="checkup-row-content">
+              <div class="checkup-row-title">특수건강검진</div>
+              <div class="checkup-row-desc">
+                유해인자(소음·화학물질·분진 등) 취급 근로자 필수 실시<br>
+                배치 전 검진 + 배치 후 정기검진 (주기는 유해인자별 상이)<br>
+                해당 여부는 보건관리자에게 확인
+              </div>
+              <span class="checkup-row-law">산업안전보건법 제130조</span>
+            </div>
+          </div>
+
+          <div class="checkup-row">
+            <div class="checkup-row-icon">🆕</div>
+            <div class="checkup-row-content">
+              <div class="checkup-row-title">배치 전 건강검진</div>
+              <div class="checkup-row-desc">
+                유해인자 취급 업무 배치 전 반드시 실시<br>
+                결과에 따라 업무 적합성 판정
+              </div>
+              <span class="checkup-row-law">산업안전보건법 제130조</span>
+            </div>
+          </div>
+
+          <div style="background:var(--teal-light); border:1.5px solid #b2e4e4; border-radius:12px; padding:14px 18px; margin-top:4px; display:flex; align-items:flex-start; gap:10px;">
+            <span style="font-size:18px; flex-shrink:0;">📢</span>
+            <div style="font-size:13px; color:#1a7a7a; line-height:1.7;">
+              <strong style="color:var(--teal);">건강검진 대상자에 한해 별도 안내 예정입니다.</strong><br>
+              대상자로 확인되는 경우 보건관리자를 통해 개별 안내드릴 예정이니 별도 조치 없이 대기해 주세요 😊
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ③ 보건 주요 규정 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📋</div>
+      <div class="section-title">보건 주요 규정</div>
+    </div>
+    <table class="info-table">
+      <thead><tr><th>항목</th><th>내용</th><th>비고</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><span class="badge">필수</span>건강검진</td>
+          <td>일반건강검진 : 사무직 2년마다 1회 실시<br>특수건강검진 : 유해물질 취급 근로자 필수 실시</td>
+          <td>산업안전보건법 제129조<br>국민건강보험법</td>
+        </tr>
+        <tr>
+          <td><span class="badge">필수</span>안전보건교육</td>
+          <td>근로자 정기교육 실시<br>사무직 : 분기 3시간 이상<br>생산직 : 분기 6시간 이상</td>
+          <td>산업안전보건법 제29조</td>
+        </tr>
+        <tr>
+          <td>유해물질 관리</td>
+          <td>작업 전 MSDS 확인 필수<br>매년 1회 이상 MSDS 교육 실시 (입사 시 / 정기교육)</td>
+          <td>산업안전보건법 제114조</td>
+        </tr>
+        <tr>
+          <td>응급상황 처리</td>
+          <td>즉시 작업 중단 → 안전·보건관리자 보고</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>보호구 착용</td>
+          <td>작업 특성에 맞는 보호구 착용 의무</td>
+          <td>산업안전보건법 제41조</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- ④ MSDS (물질안전보건자료) — 검색·필터·카드 통합 -->
+  <div class="section" id="msdsSection">
+    <div class="section-header">
+      <div class="section-icon">🧪</div>
+      <div class="section-title">MSDS (물질안전보건자료)</div>
+    </div>
+
+    <!-- MSDS 설명 -->
+    <div style="background:white; border:1.5px solid var(--card-border); border-radius:16px; padding:22px 24px; margin-bottom:20px; box-shadow:0 2px 12px rgba(45,190,122,.06);">
+      <div style="font-size:13px; font-weight:800; color:var(--teal); letter-spacing:1px; margin-bottom:8px;">MSDS란?</div>
+      <div style="font-size:14px; color:#4a7a60; line-height:1.8;">
+        <strong style="color:var(--text);">Material Safety Data Sheet</strong>의 약자로, 화학물질의 유해·위험성, 응급조치 요령, 취급 시 주의사항 등을 담은 <strong style="color:var(--text);">물질안전보건자료</strong>입니다.<br>
+        작업 전 반드시 확인하여 안전하게 물질을 취급해야 하며, 이를 제공하는 것은 사업주의 법적 의무입니다.
+        <span style="display:inline-block; margin-top:6px; font-size:11px; background:var(--green-light); color:var(--green); padding:2px 10px; border-radius:20px; font-weight:700;">산업안전보건법 제114조</span>
+      </div>
+    </div>
+
+    <!-- MSDS 확인하기 버튼 -->
+    <button class="action-btn" onclick="toggleMsdsPanel()" id="msdsToggleBtn">🧪 MSDS 확인하기 ▼</button>
+
+    <!-- MSDS 패널 (기본 접힘) -->
+    <div id="msdsPanel" class="msds-panel">
+      <!-- MSDS 검색 -->
+      <div class="msds-search-wrap">
+        <span class="msds-search-icon">🔍</span>
+        <input type="text" class="msds-search-input" id="msdsSearchInput" placeholder="물질명 또는 팀명으로 검색... (예: 톨루엔, 아세톤, 권선생산팀)" oninput="onMsdsSearch()" />
+        <button class="msds-search-clear" id="msdsSearchClear" onclick="clearMsdsSearch()">✕</button>
+      </div>
+
+      <!-- 팀 필터 -->
+      <div class="msds-team-filters" id="msdsTeamFilters">
+        <div class="msds-chip all-chip active" data-team="all" onclick="selectMsdsTeam(this)">🏭 전체</div>
+        <div class="msds-chip" data-team="권선생산팀" onclick="selectMsdsTeam(this)">🔧 권선생산팀</div>
+        <div class="msds-chip" data-team="사출생산팀" onclick="selectMsdsTeam(this)">⚙️ 사출생산팀</div>
+        <div class="msds-chip" data-team="전장생산팀" onclick="selectMsdsTeam(this)">⚡ 전장생산팀</div>
+        <div class="msds-chip" data-team="금형보전팀" onclick="selectMsdsTeam(this)">🛠️ 금형보전팀</div>
+        <div class="msds-chip" data-team="설비보전팀" onclick="selectMsdsTeam(this)">🔩 설비보전팀</div>
+        <div class="msds-chip" data-team="생산기술팀" onclick="selectMsdsTeam(this)">💡 생산기술팀</div>
+        <div class="msds-chip" data-team="생산관리팀" onclick="selectMsdsTeam(this)">📊 생산관리팀</div>
+        <div class="msds-chip" data-team="품질보증팀" onclick="selectMsdsTeam(this)">✅ 품질보증팀</div>
+        <div class="msds-chip" data-team="전동화개발팀" onclick="selectMsdsTeam(this)">🔋 전동화개발팀</div>
+      </div>
+
+      <!-- 결과 -->
+      <div class="msds-result-header">
+        <div class="msds-result-count" id="msdsResultCount"></div>
+      </div>
+      <div id="msdsContainer"></div>
+    </div>
+  </div>
+
+  <!-- ⑤ 2026 건강증진 프로그램 영상 -->
+  <div class="section" id="healthSection">
+    <div class="section-header">
+      <div class="section-icon">💚</div>
+      <div class="section-title">2026 건강증진 프로그램</div>
+    </div>
+
+    <div class="notice-banner" style="margin-bottom:20px;">
+      <span class="notice-icon">💡</span>
+      <div class="notice-text">
+        <strong>건강증진 프로그램 참여 신청</strong>은 아래 버튼을 통해 진행해 주세요.<br>
+        영상을 먼저 확인하신 후 참여 신청해 주시면 됩니다 😊
+      </div>
+    </div>
+
+    <div class="link-buttons" style="margin-bottom:20px;">
+      <button class="action-btn secondary" onclick="window.open('https://script.google.com/macros/s/AKfycbyLzDoSNmq93W4jKTm4ObUlfOt6o4k5kXljs9Ckhz2HO5fY66uXzZNSvXumx01kSQBC/exec','_blank')">✅ 프로그램 참여 신청하기</button>
+    </div>
+
+    <div class="video-section">
+      <div class="video-card" id="vc0">
+        <div class="video-header" onclick="toggleVideo('vc0')">
+          <div class="play-btn">▶</div>
+          <div class="video-info">
+            <div class="video-title">🐰 Healthy Bunny — 2026 건강증진 프로그램 소개</div>
+            <div class="video-meta">
+              <span class="video-tag">📹 영상 포함</span>
+              클릭하면 바로 재생됩니다
+            </div>
+          </div>
+          <span class="video-arrow">▼</span>
+        </div>
+        <div class="video-body">
+          <div class="video-player-wrap">
+            <video id="video0" controls playsinline webkit-playsinline preload="metadata"
+              poster="">
+              <source src="https://www.genspark.ai/api/files/s/zvOZo7HS" type="video/mp4">
+              브라우저가 동영상을 지원하지 않습니다.
+            </video>
+          </div>
+          <div style="padding:12px 20px 16px;">
+            <div style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:6px;">
+              <span>🐰</span>
+              <span>Healthy Bunny — 건강한 직장생활을 위한 건강증진 프로그램 안내 영상입니다.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑥ 응급처치 및 사고 대응 영상 -->
+  <div class="section" id="videoSection">
+    <div class="section-header">
+      <div class="section-icon">🎬</div>
+      <div class="section-title">응급처치 및 사고 대응절차 영상</div>
+    </div>
+
+    <div class="notice-banner" style="margin-bottom:20px;">
+      <span class="notice-icon">🚑</span>
+      <div class="notice-text">
+        <strong>재해 형태별 응급처치 및 사고 대응 절차</strong>를 꼭 확인해 주세요.<br>
+        실제 상황 발생 시 당황하지 않고 올바르게 대응할 수 있도록 영상을 끝까지 시청해 주세요.
+      </div>
+    </div>
+
+    <div class="video-section">
+      <div class="video-card" id="vc1">
+        <div class="video-header" onclick="toggleVideo('vc1')">
+          <div class="play-btn">▶</div>
+          <div class="video-info">
+            <div class="video-title">🚑 재해 형태별 응급처치 및 사고 대응절차</div>
+            <div class="video-meta">
+              <span class="video-tag">📹 영상 포함</span>
+              클릭하면 바로 재생됩니다 · 필수 시청
+            </div>
+          </div>
+          <span class="video-arrow">▼</span>
+        </div>
+        <div class="video-body">
+          <div class="video-player-wrap">
+            <video id="video1" controls playsinline webkit-playsinline preload="metadata">
+              <source src="https://www.genspark.ai/api/files/s/tr8vkUw8" type="video/mp4">
+              브라우저가 동영상을 지원하지 않습니다.
+            </video>
+          </div>
+          <div style="padding:12px 20px 16px;">
+            <div style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:6px;">
+              <span>⚠️</span>
+              <span>산업현장에서 발생할 수 있는 재해 유형별 응급처치 방법과 사고 대응 절차를 안내합니다.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑦ 응급상황 처리 절차 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">🚨</div>
+      <div class="section-title">응급상황 처리 절차</div>
+    </div>
+    <div class="card-grid">
+      <div class="step-card">
+        <div class="step-no">1</div>
+        <div class="step-title">즉시 작업 중단</div>
+        <div class="step-desc">본인 또는 동료의 이상 징후 확인 시 즉시 작업을 멈추고 주변 위험요인을 차단합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-no">2</div>
+        <div class="step-title">안전·보건관리자 보고</div>
+        <div class="step-desc">혼자 판단하지 말고 즉시 안전관리자 또는 보건관리자에게 알려 초기 대응을 받습니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-no">3</div>
+        <div class="step-title">필요 시 119 및 의료기관</div>
+        <div class="step-desc">의식 저하, 출혈, 골절 의심, 화상 등 긴급상황은 119 연락 후 즉시 병원으로 이동합니다.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-no">4</div>
+        <div class="step-title">혼자 참고 넘기지 않기</div>
+        <div class="step-desc">작은 통증이나 이상 증상도 초기에 공유해야 큰 사고를 예방할 수 있습니다.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑧ FAQ -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">💬</div>
+      <div class="section-title">자주 묻는 질문</div>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item">
+        <div class="faq-q">
+          <div class="q-mark">Q</div><span>몸이 아프면 어떻게 하나요?</span><span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a">
+          팀장 보고 후 근태신청서(연차·반차·반반차)를 작성한 뒤 귀가합니다.<br>
+          긴급 상황 시 119 연락 후 안전·보건관리자 및 경영지원팀에 즉시 보고해 주세요.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <div class="q-mark">Q</div><span>건강검진은 어디서 받나요?</span><span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a">
+          회사 지정 의료기관을 통해 실시합니다.<br>
+          당해년도 건강검진 대상자는 그룹웨어 공지를 통해 사전 안내됩니다.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <div class="q-mark">Q</div><span>작업 중 다쳤을 때는 어떻게 하나요?</span><span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a">
+          ① 즉시 작업 중단 → ② 안전·보건관리자 보고 → ③ 필요 시 의료기관 방문<br><br>
+          혼자 참고 넘기지 마세요! 작은 부상도 반드시 보고해 주세요.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <div class="q-mark">Q</div><span>보호구는 어디서 받나요?</span><span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a">
+          안전·보건관리자에게 요청하시면 작업 특성에 맞는 보호구를 지급받으실 수 있습니다.
+        </div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">
+          <div class="q-mark">Q</div><span>건강증진 프로그램은 누구나 참여할 수 있나요?</span><span class="faq-arrow">▼</span>
+        </div>
+        <div class="faq-a">
+          네, DURING 전 임직원 누구나 참여 가능합니다.<br>
+          위의 참여 신청 버튼을 통해 신청하시거나, 보건관리자에게 문의해 주세요.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ⑨ 담당자 연락처 -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-icon">📞</div>
+      <div class="section-title">담당자 연락처</div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-emoji">🩺</div>
+        <div class="contact-role">보건관리자</div>
+        <div class="contact-name">김보현</div>
+        <div class="contact-info">
+          📱 010-4927-6120<br>
+          ✉️ <a href="mailto:kbh2021@e-during.co.kr">kbh2021@e-during.co.kr</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-emoji">🦺</div>
+        <div class="contact-role">안전관리자</div>
+        <div class="contact-name">여지훈</div>
+        <div class="contact-info">
+          📱 010-4939-4470<br>
+          ✉️ <a href="mailto:skaqwb@e-during.co.kr">skaqwb@e-during.co.kr</a>
+        </div>
+      </div>
+      <div class="contact-card">
+        <div class="contact-emoji">🏥</div>
+        <div class="contact-role">응급 연락</div>
+        <div class="contact-name">119 / 1339</div>
+        <div class="contact-info">
+          🚒 소방서 · 구급 : 119<br>
+          🏥 응급의료 정보 : 1339
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-logo">DURING</div>
+  <div class="footer-divider"></div>
+  <p>본 문서는 DURING 신규 입사자 보건 온보딩 가이드입니다</p>
+  <p style="margin-top:4px;">문의 : 보건관리자 김보현 · kbh2021@e-during.co.kr</p>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script>
+  /* ══════════════════════════════════════════════
+     MSDS 설정
+  ══════════════════════════════════════════════ */
+  var PDF_FOLDER = 'msds';  // PDF 파일이 들어있는 폴더명
+
+  var TEAM_EMOJI = {
+    '권선생산팀': '🔧', '사출생산팀': '⚙️', '전장생산팀': '⚡',
+    '금형보전팀': '🛠️', '설비보전팀': '🔩', '생산기술팀': '💡',
+    '생산관리팀': '📊', '품질보증팀': '✅', '전동화개발팀': '🔋'
+  };
+
+  var MSDS_TEAMS = Object.keys(TEAM_EMOJI);
+
+  /* ──────────────────────────────────────────────
+     ★ MSDS 파일 목록 (여기에 PDF 파일명만 추가하세요!)
+
+     파일명 형식: "팀명_물질명_MSDS.pdf"
+     msds/ 폴더에 PDF를 넣고, 아래 배열에 파일명을 추가하면 끝!
+  ────────────────────────────────────────────── */
+  var PDF_FILES = [
+    // 권선생산팀 (11)
+    '권선생산팀_구리스EP0_MSDS.pdf',
+    '권선생산팀_WD-40_MSDS.pdf',
+    '권선생산팀_SUPERLUBE_MSDS.pdf',
+    '권선생산팀_초정밀전기접점세정제_MSDS.pdf',
+    '권선생산팀_에탄올95_MSDS.pdf',
+    '권선생산팀_프라가드_MSDS.pdf',
+    '권선생산팀_SSR-450(나바켐)_MSDS.pdf',
+    '권선생산팀_T-150_MSDS.pdf',
+    '권선생산팀_KS-AMP-26_MSDS.pdf',
+    '권선생산팀_V411-D_MSDS.pdf',
+    '권선생산팀_V706-D_MSDS.pdf',
+    // 금형보전팀 (7)
+    '금형보전팀_WD-40_MSDS.pdf',
+    '금형보전팀_SUPERLUBE_MSDS.pdf',
+    '금형보전팀_에탄올95_MSDS.pdf',
+    '금형보전팀_J-279 금형특수방청제_MSDS.pdf',
+    '금형보전팀_알곤_MSDS.pdf',
+    '금형보전팀_DS M CLEAN 4000_MSDS.pdf',
+    '금형보전팀_현대 이형제_MSDS.pdf',
+    // 사출생산팀 (9)
+    '사출생산팀_구리스EP0_MSDS.pdf',
+    '사출생산팀_WD-40_MSDS.pdf',
+    '사출생산팀_SUPERLUBE_MSDS.pdf',
+    '사출생산팀_증류수_MSDS.pdf',
+    '사출생산팀_TECTYL POWER 46_MSDS.pdf',
+    '사출생산팀_에탄올95_MSDS.pdf',
+    '사출생산팀_HD46 란도_MSDS.pdf',
+    '사출생산팀_서미아오일B_MSDS.pdf',
+    '사출생산팀_토나오일 S2M_MSDS.pdf',
+    // 생산관리팀 (35)
+    '생산관리팀_Co-Cast Resin Harderner(경화제)_MSDS.pdf',
+    '생산관리팀_XM25 Diamond Suspension(광택제)_MSDS.pdf',
+    '생산관리팀_RTP 0205 TFE15 BLACK_MSDS.pdf',
+    '생산관리팀_LDPE MB9205_MSDS.pdf',
+    '생산관리팀_ABS XR409H_MSDS.pdf',
+    '생산관리팀_TA210G40LM_MSDS.pdf',
+    '생산관리팀_KOPLA KBE1033BK900YR_MSDS.pdf',
+    '생산관리팀_RTP 1099X 117442 BLACK_MSDS.pdf',
+    '생산관리팀_GFN3-GY5G064_MSDS.pdf',
+    '생산관리팀_DIC.PPS FZ-1140-D5_MSDS.pdf',
+    '생산관리팀_ULDS4090G6LSBK15077_MSDS.pdf',
+    '생산관리팀_ULTA3HG7BKQ1720560_MSDS.pdf',
+    '생산관리팀_KP3372BL_MSDS.pdf',
+    '생산관리팀_RTP 1099X 117492A NATURAL_MSDS.pdf',
+    '생산관리팀_F734G20_MSDS.pdf',
+    '생산관리팀_F10G15_MSDS.pdf',
+    '생산관리팀_TA244G20FR_MSDS.pdf',
+    '생산관리팀_TA210G35 NCM_MSDS.pdf',
+    '생산관리팀_A3G25LT_MSDS.pdf',
+    '생산관리팀_A3G30GP_MSDS.pdf',
+    '생산관리팀_F10G30LM_MSDS.pdf',
+    '생산관리팀_ULTRAMID A218 V35 BLACK 21N-K_MSDS.pdf',
+    '생산관리팀_ULTRAMID A218 V35 NATURAL_MSDS.pdf',
+    '생산관리팀_KP213G30BL YR_MSDS.pdf',
+    '생산관리팀_HYTREL G4074_MSDS.pdf',
+    '생산관리팀_KEPAMID 1300CRH_MSDS.pdf',
+    '생산관리팀_TECHNYL 1021GF6 BK 0179_MSDS.pdf',
+    '생산관리팀_Ultramid A3WG3 BK20560_MSDS.pdf',
+    '생산관리팀_Ultramid A3WG6 BK20560_MSDS.pdf',
+    '생산관리팀_ZYTEL HTN51G35HSL BK083_MSDS.pdf',
+    '생산관리팀_TB120G30_MSDS.pdf',
+    '생산관리팀_ULD.B4300G6 LS BK15073_MSDS.pdf',
+    '생산관리팀_ULT.8233GWHS BK102-A_MSDS.pdf',
+    '생산관리팀_ULT.A3EG6 BK00564_MSDS.pdf',
+    '생산관리팀_ULT.A3HG7 UN00002_MSDS.pdf',
+    // 설비보전팀 (1)
+    '설비보전팀_WD-40_MSDS.pdf',
+    // 전장생산팀 (3)
+    '전장생산팀_WD-40_MSDS.pdf',
+    '전장생산팀_에탄올95_MSDS.pdf',
+    '전장생산팀_하나씨엔지 파라핀오일_MSDS.pdf',
+    // 품질보증팀 (7)
+    '품질보증팀_개미산_MSDS.pdf',
+    '품질보증팀_WD-40_MSDS.pdf',
+    '품질보증팀_에탄올95_MSDS.pdf',
+    '품질보증팀_T-150_MSDS.pdf',
+    '품질보증팀_KS-AMP-26_MSDS.pdf',
+    '품질보증팀_Solder Alloy 99.3Sn 0.7Cu_MSDS.pdf',
+    '품질보증팀_PHENOLPHTHALEIN SOLUTION_MSDS.pdf',
+  ];
+
+  /* MSDS 상태 */
+  var msdsFiles = [];
+  var msdsActiveTeam = 'all';
+  var msdsSearchQuery = '';
+
+  /* 파일명 파싱 */
+  function parseMsdsFileName(name) {
+    var noExt = name.replace(/\.[^/.]+$/, '');
+    var parts = noExt.split('_');
+    var team = '';
+    var substance = '';
+    if (parts.length >= 1) {
+      var maybeTeam = parts[0].trim();
+      if (MSDS_TEAMS.indexOf(maybeTeam) !== -1) {
+        team = maybeTeam;
+        substance = parts.slice(1).filter(function(p) { return p.toUpperCase() !== 'MSDS'; }).join(' ').trim();
+      } else {
+        for (var i = 0; i < MSDS_TEAMS.length; i++) {
+          if (noExt.indexOf(MSDS_TEAMS[i]) !== -1) { team = MSDS_TEAMS[i]; break; }
+        }
+        substance = parts.filter(function(p) { return p.toUpperCase() !== 'MSDS' && p !== team; }).join(' ').trim();
+      }
+    }
+    if (!substance) substance = noExt;
+    return { team: team, substance: substance };
+  }
+
+  /* 파일 로드 */
+  function loadMsdsFiles() {
+    msdsFiles = PDF_FILES.filter(function(f) { return f; }).map(function(name) {
+      var parsed = parseMsdsFileName(name);
+      return { name: name, team: parsed.team, substance: parsed.substance, url: PDF_FOLDER + '/' + encodeURIComponent(name) };
+    });
+    renderMsds();
+  }
+
+  /* 렌더링 */
+  function renderMsds() {
+    var container = document.getElementById('msdsContainer');
+    var countEl = document.getElementById('msdsResultCount');
+
+    if (msdsFiles.length === 0) {
+      countEl.innerHTML = '<em>0</em>개의 MSDS';
+      container.innerHTML = '<div class="msds-empty"><div class="msds-empty-icon">📂</div><div class="msds-empty-title">등록된 MSDS가 없습니다</div><div class="msds-empty-desc">msds/ 폴더에 PDF 파일을 넣고,<br>HTML 파일 내 <strong>PDF_FILES</strong> 배열에 파일명을 추가해 주세요.<br><br>파일명 형식: <strong>팀명_물질명_MSDS.pdf</strong></div></div>';
+      return;
+    }
+
+    var q = msdsSearchQuery.toLowerCase();
+    var filtered = msdsFiles;
+    if (msdsActiveTeam !== 'all') {
+      filtered = filtered.filter(function(f) { return f.team === msdsActiveTeam; });
+    }
+    if (q) {
+      filtered = filtered.filter(function(f) {
+        return f.substance.toLowerCase().indexOf(q) !== -1 || f.team.toLowerCase().indexOf(q) !== -1 || f.name.toLowerCase().indexOf(q) !== -1;
+      });
+    }
+
+    countEl.innerHTML = '<em>' + filtered.length + '</em>개의 MSDS';
+
+    if (filtered.length === 0) {
+      container.innerHTML = '<div class="msds-empty"><div class="msds-empty-icon">🔍</div><div class="msds-empty-title">검색 결과가 없어요</div><div class="msds-empty-desc">"' + msdsSearchQuery + '"에 해당하는 MSDS가 없습니다.<br>물질명이나 팀명을 다시 확인해 주세요.</div></div>';
+      return;
+    }
+
+    var html = '<div class="msds-grid">';
+    filtered.forEach(function(file) {
+      var emoji = TEAM_EMOJI[file.team] || '📁';
+      html += '<a class="msds-card" href="' + file.url + '" target="_blank" rel="noopener noreferrer">' +
+        '<div class="msds-card-top">' +
+          '<div class="msds-pdf-icon">📄</div>' +
+          '<div class="msds-info">' +
+            '<div class="msds-substance">' + highlightMsdsText(file.substance || file.name, q) + '</div>' +
+            '<div class="msds-team-badge">' + emoji + ' ' + (file.team || '미분류') + '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="msds-card-bottom">' +
+          '<span class="msds-filename">' + file.name + '</span>' +
+          '<span class="msds-open-btn">열기 →</span>' +
+        '</div>' +
+      '</a>';
+    });
+    html += '</div>';
+    container.innerHTML = html;
+  }
+
+  function highlightMsdsText(text, query) {
+    if (!query) return text;
+    var regex = new RegExp('(' + query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
+    return text.replace(regex, '<mark>$1</mark>');
+  }
+
+  function toggleMsdsPanel() {
+    var panel = document.getElementById('msdsPanel');
+    var btn = document.getElementById('msdsToggleBtn');
+    var isOpen = panel.classList.contains('open');
+    panel.classList.toggle('open', !isOpen);
+    btn.innerHTML = isOpen ? '🧪 MSDS 확인하기 ▼' : '🧪 MSDS 접기 ▲';
+  }
+
+  function onMsdsSearch() {
+    var input = document.getElementById('msdsSearchInput');
+    var clearBtn = document.getElementById('msdsSearchClear');
+    msdsSearchQuery = input.value.trim();
+    clearBtn.classList.toggle('visible', msdsSearchQuery.length > 0);
+    renderMsds();
+  }
+
+  function clearMsdsSearch() {
+    document.getElementById('msdsSearchInput').value = '';
+    document.getElementById('msdsSearchClear').classList.remove('visible');
+    msdsSearchQuery = '';
+    renderMsds();
+  }
+
+  function selectMsdsTeam(el) {
+    document.querySelectorAll('.msds-chip').forEach(function(c) { c.classList.remove('active'); });
+    el.classList.add('active');
+    msdsActiveTeam = el.dataset.team;
+    renderMsds();
+  }
+
+  /* ══════════════════════════════════════════════
+     온보딩 기능
+  ══════════════════════════════════════════════ */
+
+  /* ── 체크리스트 ── */
+  function toggleCheck(el) {
+    el.classList.toggle('done');
+    el.classList.remove('flash');
+    void el.offsetWidth;
+    if (el.classList.contains('done')) el.classList.add('flash');
+    updateProgress();
+  }
+
+  function updateProgress() {
+    var total = document.querySelectorAll('#checklist li').length;
+    var done  = document.querySelectorAll('#checklist li.done').length;
+    var pct   = Math.round((done / total) * 100);
+    document.getElementById('progressFill').style.width = pct + '%';
+    document.getElementById('progressPct').textContent  = pct + '%';
+    if (pct === 100) showToast('🎉 모든 항목을 완료했어요! 정말 수고하셨습니다!');
+  }
+
+  /* ── 건강검진 기준 아코디언 ── */
+  function toggleCheckup() {
+    var body   = document.getElementById('checkupBody');
+    var header = document.getElementById('checkupHeader');
+    var isOpen = body.classList.contains('open');
+    body.classList.toggle('open', !isOpen);
+    header.classList.toggle('open', !isOpen);
+  }
+
+  /* ── 영상 카드 아코디언 ── */
+  function toggleVideo(id) {
+    var card   = document.getElementById(id);
+    var isOpen = card.classList.contains('active');
+
+    document.querySelectorAll('.video-card').forEach(function(c) {
+      if (c.id !== id) {
+        c.classList.remove('active');
+        var v = c.querySelector('video');
+        if (v) v.pause();
+      }
+    });
+
+    if (!isOpen) {
+      card.classList.add('active');
+    } else {
+      card.classList.remove('active');
+      var v = card.querySelector('video');
+      if (v) v.pause();
+    }
+  }
+
+  /* ── 토스트 ── */
+  function showToast(msg) {
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(t._timer);
+    t._timer = setTimeout(function () { t.classList.remove('show'); }, 3000);
+  }
+
+  /* ══════════════════════════════════════════════
+     초기화
+  ══════════════════════════════════════════════ */
+  document.addEventListener('DOMContentLoaded', function () {
+    /* MSDS 로드 */
+    loadMsdsFiles();
+
+    /* FAQ 이벤트 위임 */
+    document.getElementById('faqList').addEventListener('click', function (e) {
+      var q = e.target.closest('.faq-q');
+      if (!q) return;
+      var item   = q.closest('.faq-item');
+      var answer = q.nextElementSibling;
+      var isOpen = item.classList.contains('active');
+
+      document.querySelectorAll('.faq-item').forEach(function (i) {
+        i.classList.remove('active');
+        i.querySelector('.faq-a').classList.remove('open');
+      });
+
+      if (!isOpen) {
+        item.classList.add('active');
+        answer.classList.add('open');
+      }
+    });
+  });
+</script>
+</body>
+</html>
